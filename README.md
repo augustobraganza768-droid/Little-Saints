@@ -28,3 +28,6 @@ Personaje recortado con transparencia, ovejita vectorial detallada, catedral ilu
 - Puertas con bisagras laterales y giro hacia el interior mediante perspectiva CSS.
 - Fresco celestial original, sin recompresión.
 - Catedral con dos vistas: fachada y rosetón.
+
+## 6.0 — Divine Crystal Gates
+Puertas SVG de vitrales, fichas ampliadas y calendario mensual con festividad móvil. Las referencias generales son puntos de partida, no una verificación exhaustiva.
